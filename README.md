@@ -106,8 +106,6 @@ authentication, storage and public data services.
 - [Task-manager-and-reminder](https://github.com/roshanaryal1/Task-manager-and-reminder):
   TaskFlow, a full-stack task manager with reminders and analytics.
   React, TypeScript, Vite.
-- [quiz-app-froentend](https://github.com/roshanaryal1/quiz-app-froentend):
-  quiz tournament web app. React.
 - Data science coursework:
   [diabetes-prediction](https://github.com/roshanaryal1/diabetes-prediction) ·
   [air-nz-stock-linear-regression](https://github.com/roshanaryal1/air-nz-stock-linear-regression) ·
