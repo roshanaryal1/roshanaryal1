@@ -35,13 +35,13 @@ New Zealand from January 2027**.
     <td width="50%" valign="top">
       <a href="https://github.com/roshanaryal1/SafeRoute"><img src="assets/saferoute.png" alt="SafeRoute inputs and SHAP explanation"></a>
       <h3>SafeRoute</h3>
-      <p>Explainable road-risk scoring that shows which conditions raised or lowered every score. <b>First place, Innovation Challenge 2026</b>; selected for the SSD 2026 project showcase. Random Forest with TreeSHAP, R² 0.88 on held-out synthetic data, 32 automated tests.</p>
+      <p>Explainable road-risk scoring that shows which conditions raised or lowered every score. <b>First place, Innovation Challenge 2026</b>; presented at the SSD 2026 project showcase. Random Forest with TreeSHAP, R² 0.88 on held-out synthetic data, 32 automated tests.</p>
       <p><b>Python · scikit-learn · SHAP · Streamlit</b><br><a href="https://roadaccident-roshanar-aryal.streamlit.app/">Live demo</a> · <a href="https://github.com/roshanaryal1/SafeRoute">code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/roshanaryal1/serialisation-ceiling-artifact"><img src="assets/serialisation-ceiling.png" alt="Cold-start decomposition chart"></a>
       <h3>Why browser search breaks between 61,000 and 67,000 documents</h3>
-      <p>Found and fixed a hard failure in in-browser semantic search: the JSON vector file exceeds Chrome's maximum string length. A binary format is 5.19× smaller and cannot hit the limit. <b>Paper accepted at SSD 2026.</b> CI re-runs the analysis and checks the published numbers on every push.</p>
+      <p>Found and fixed a hard failure in in-browser semantic search: the JSON vector file exceeds Chrome's maximum string length. A binary format is 5.19× smaller and cannot hit the limit. <b>Paper presented at SSD 2026.</b> CI re-runs the analysis and checks the published numbers on every push.</p>
       <p><b>JavaScript · WebAssembly · Playwright · Python</b><br><a href="https://github.com/roshanaryal1/serialisation-ceiling-artifact">code and data</a></p>
     </td>
   </tr>
@@ -70,8 +70,9 @@ New Zealand from January 2027**.
 
 **Independent research** · 2025 to present
 
-- Four studies in 2026, each with a public, reproducible pipeline: one paper
-  accepted, one published, one under review, one preprint.
+- Four studies in 2026, each with a public, reproducible pipeline: one presented
+  at SSD 2026 and in production for the proceedings, one published, two under
+  journal review (one also a preprint).
 
 ## Tech stack
 
@@ -93,9 +94,9 @@ authentication, storage and public data services.
 
 | Work | Status | Code and data |
 |---|---|---|
-| A Serialisation Ceiling in Browser-Native Semantic Retrieval | Accepted, SSD 2026 (Atlantis Press, Springer Nature) | [repo](https://github.com/roshanaryal1/serialisation-ceiling-artifact) |
+| A Serialisation Ceiling in Browser-Native Semantic Retrieval | Presented at SSD 2026, 26 November 2026; in production for the proceedings (Atlantis Press, Springer Nature) | [repo](https://github.com/roshanaryal1/serialisation-ceiling-artifact) |
 | Large Language Models as Systems Architects | Published, Cureus Journal of Computer Science, November 2026 · [DOI](https://doi.org/10.7759/s44389-026-00392-5) | [repo](https://github.com/roshanaryal1/llm-architects) |
-| Model, Not Mode: fast versus reasoning modes across six LLM families | Preprint · [DOI](https://doi.org/10.20944/preprints202610.2826.v1) | [repo](https://github.com/roshanaryal1/reasoning-mode-grid) |
+| Model, Not Mode: fast versus reasoning modes across six LLM families | Preprint, under journal review · [DOI](https://doi.org/10.20944/preprints202610.2826.v1) | [repo](https://github.com/roshanaryal1/reasoning-mode-grid) |
 | Light condition, weather and injury severity in NZ road crashes, 2010-2024 | Under peer review · [DOI](https://doi.org/10.5281/zenodo.21839911) | [repo](https://github.com/roshanaryal1/cas-severity) |
 
 ## More projects
