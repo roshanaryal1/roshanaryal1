@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Roshan Aryal, AI and software engineer, Auckland" src="assets/banner-light.svg" width="100%">
+  <img alt="Roshan Aryal, applied AI engineer, Auckland" src="assets/banner-light.svg" width="100%">
 </picture>
 
 I build AI products end to end, from the model and the data pipeline to the
