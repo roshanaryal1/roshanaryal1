@@ -5,9 +5,9 @@
 
 I build AI products end to end, from the model and the data pipeline to the
 interface, the tests and the deployment, and I measure whether they actually
-work. I finish my Bachelor of Information Technology in December 2026 and am
-looking for **graduate AI, machine learning or software engineering roles in
-New Zealand from January 2027**.
+work. I completed my Bachelor of Information Technology in December 2026 and am
+**available now for AI, machine learning or software engineering roles in New
+Zealand**.
 
 [![Email](https://img.shields.io/badge/Email-roshanaryaal%40gmail.com-087F78?style=flat-square&logo=gmail&logoColor=white)](mailto:roshanaryaal@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-roshanaryaal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshanaryaal/)
@@ -97,7 +97,7 @@ authentication, storage and public data services.
 | A Serialisation Ceiling in Browser-Native Semantic Retrieval | Published, SSD 2026 proceedings (Atlantis Press), December 2026 · [DOI](https://doi.org/10.2991/978-94-6239-899-3_3) | [repo](https://github.com/roshanaryal1/serialisation-ceiling-artifact) |
 | Large Language Models as Systems Architects | Published, Cureus Journal of Computer Science, November 2026 · [DOI](https://doi.org/10.7759/s44389-026-00392-5) | [repo](https://github.com/roshanaryal1/llm-architects) |
 | Model, Not Mode: fast versus reasoning modes across six LLM families | Preprint, under journal review · [DOI](https://doi.org/10.20944/preprints202610.2826.v1) | [repo](https://github.com/roshanaryal1/reasoning-mode-grid) |
-| Light condition, weather and injury severity in NZ road crashes, 2010-2024 | Under peer review · [DOI](https://doi.org/10.5281/zenodo.21839911) | [repo](https://github.com/roshanaryal1/cas-severity) |
+| Light condition, weather and injury severity in NZ road crashes, 2010-2024 | Under peer review · [data DOI (Zenodo)](https://doi.org/10.5281/zenodo.21839911) | [repo](https://github.com/roshanaryal1/cas-severity) |
 
 ## More projects
 
