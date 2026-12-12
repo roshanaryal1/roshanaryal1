@@ -7,9 +7,9 @@
     <text x="56" y="232" font-size="17" fill="#4E5966">Auckland, New Zealand  ·  Bachelor of Information Technology, December 2026</text>
     <line x1="850" y1="56" x2="850" y2="232" stroke="#D5DBE1" stroke-width="2"/>
     <text x="882" y="84" font-size="30" font-weight="800" fill="#087F78">SSD 2026</text>
-    <text x="882" y="108" font-size="15" fill="#4E5966">accepted research paper</text>
+    <text x="882" y="108" font-size="15" fill="#4E5966">published research paper</text>
     <text x="882" y="160" font-size="30" font-weight="800" fill="#087F78">1st place</text>
     <text x="882" y="184" font-size="15" fill="#4E5966">Innovation Challenge 2026</text>
-    <text x="882" y="228" font-size="15" fill="#4E5966">3 live products  ·  4 papers in 2026</text>
+    <text x="882" y="228" font-size="15" fill="#4E5966">3 live products · 2 published papers</text>
   </g>
 </svg>
