@@ -55,18 +55,21 @@ Zealand**.
   into a live recruiter workflow: LLM orchestration, authentication and access
   control, PostgreSQL data layer.
 - Structured LLM scoring engine with Pydantic v2 schema validation, corrective
-  retry on malformed output and multi-provider failover, replacing a 30 to 45
-  minute manual process with a pipeline that runs in under 30 seconds.
+  retry on malformed output and multi-provider failover, plus an offline
+  evaluation gate in CI so a prompt or model change that lowers quality fails
+  the build.
 - Audit logging with SHA-256-hashed personal data; deployed on Railway and
   Vercel with GitHub Actions CI/CD.
 - Stack: Python, FastAPI, SQLAlchemy, PostgreSQL with pgvector, Anthropic
   Claude, React 19, Vite, Sentry, OpenTelemetry.
 
-**Industry capstone, India New Zealand Business Council** · 2026, in progress
+**Software Engineer, industry placement, India New Zealand Business Council** · July to December 2026
 
-- Trade-intelligence platform built by a three-person team under a formal MOU.
-  My scope: the SIP pipeline, the FTA Implementation Centre, the approved-facts
-  library and a cross-repository news engine.
+- AI operating system built by a three-person team under a formal MOU
+  ([repo](https://github.com/India-New-Zealand-Business-Council/inzbc)). My
+  scope: the SIP run lifecycle and APIs, a transactional append-only audit
+  trail, the FTA Explainer, the Communications Assistant and a cross-repository
+  news engine.
 
 **Independent research** · 2025 to present
 
