@@ -43,10 +43,10 @@ pipeline, API, interface, evaluation, tests and deployment.
       <p><b>Python · scikit-learn · SHAP · Streamlit</b><br><a href="https://roadaccident-roshanar-aryal.streamlit.app/">Live demo</a> · <a href="https://github.com/roshanaryal1/SafeRoute">code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/roshanaryal1/serialisation-ceiling-artifact"><img src="assets/serialisation-ceiling.png" alt="Cold-start decomposition chart"></a>
+      <a href="https://github.com/roshanaryal1/serialisation-ceiling-browser-semantic-retrieval"><img src="assets/serialisation-ceiling.png" alt="Cold-start decomposition chart"></a>
       <h3>Why browser search breaks between 61,000 and 67,000 documents</h3>
       <p>Found and fixed a hard failure in in-browser semantic search: the JSON vector file exceeds Chrome's maximum string length. A binary format is 5.19× smaller and cannot hit the limit. <b>Paper published in the SSD 2026 proceedings.</b> CI re-runs the analysis and checks the published numbers on every push.</p>
-      <p><b>JavaScript · WebAssembly · Playwright · Python</b><br><a href="https://github.com/roshanaryal1/serialisation-ceiling-artifact">code and data</a></p>
+      <p><b>JavaScript · WebAssembly · Playwright · Python</b><br><a href="https://github.com/roshanaryal1/serialisation-ceiling-browser-semantic-retrieval">code and data</a></p>
     </td>
   </tr>
 </table>
@@ -89,8 +89,8 @@ control plane for local LLM agents with approvals, leases and recovery drills
 
 ## Publications
 
-- [Large Language Models as Systems Architects](https://doi.org/10.7759/s44389-026-00392-5), Cureus Journal of Computer Science, 2026 ([code](https://github.com/roshanaryal1/llm-architects))
-- [A Serialisation Ceiling in Browser-Native Semantic Retrieval](https://doi.org/10.2991/978-94-6239-899-3_3), SSD 2026 proceedings, Atlantis Press ([code and data](https://github.com/roshanaryal1/serialisation-ceiling-artifact))
+- [Large Language Models as Systems Architects](https://doi.org/10.7759/s44389-026-00392-5), Cureus Journal of Computer Science, 2026 ([code](https://github.com/roshanaryal1/llms-as-systems-architects))
+- [A Serialisation Ceiling in Browser-Native Semantic Retrieval](https://doi.org/10.2991/978-94-6239-899-3_3), SSD 2026 proceedings, Atlantis Press ([code and data](https://github.com/roshanaryal1/serialisation-ceiling-browser-semantic-retrieval))
 - [Model, Not Mode](https://doi.org/10.20944/preprints202610.2826.v1), preprint, under review ([code](https://github.com/roshanaryal1/reasoning-mode-grid))
 
 ## Education
