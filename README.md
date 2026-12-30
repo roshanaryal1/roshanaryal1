@@ -32,7 +32,7 @@ pipeline, API, interface, evaluation, tests and deployment.
       <a href="https://github.com/roshanaryal1/credit-desk"><img src="assets/credit-desk.png" alt="Credit Desk review queue"></a>
       <h3>Credit Desk</h3>
       <p>Credit operations desk for invoice finance. Deterministic checks flag risky invoices, an LLM explains each flag and must cite the source records, a validator rejects anything it cannot ground, and an analyst makes every decision. Includes a trust panel and exact decision replay.</p>
-      <p><b>TypeScript · Next.js · PostgreSQL (Drizzle) · OpenAI API</b><br><a href="https://creditdesk.roshanaryal.com">Live demo</a> · <a href="https://github.com/roshanaryal1/credit-desk">code</a></p>
+      <p><b>TypeScript · Next.js · PostgreSQL (Drizzle) · LLM on Groq</b><br><a href="https://creditdesk.roshanaryal.com">Live demo</a> · <a href="https://github.com/roshanaryal1/credit-desk">code</a></p>
     </td>
   </tr>
   <tr>
@@ -47,6 +47,14 @@ pipeline, API, interface, evaluation, tests and deployment.
       <h3>Why browser search breaks between 61,000 and 67,000 documents</h3>
       <p>Found and fixed a hard failure in in-browser semantic search: the JSON vector file exceeds Chrome's maximum string length. A binary format is 5.19× smaller and cannot hit the limit. <b>Paper published in the SSD 2026 proceedings.</b> CI re-runs the analysis and checks the published numbers on every push.</p>
       <p><b>JavaScript · WebAssembly · Playwright · Python</b><br><a href="https://github.com/roshanaryal1/serialisation-ceiling-browser-semantic-retrieval">code and data</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://switchboard.roshanaryal.com"><img src="assets/switchboard.png" alt="Switchboard showing four planned changes that wait for approval"></a>
+      <h3>Switchboard</h3>
+      <p>Prototype AI work router. One plain-English request becomes a checked plan across four systems. It looks things up first, asks a person once before any change, then does the work through a policy gateway with retries, undo and a hash-chained audit log. The systems are mocks with fictional data, and the live demo replays recorded plans.</p>
+      <p><b>Python · FastAPI · MCP · PostgreSQL · React · TypeScript</b><br><a href="https://switchboard.roshanaryal.com">Live site</a> (login on request) · code private</p>
     </td>
   </tr>
 </table>
